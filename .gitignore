@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env.local
+
+# Model caches / data
+inputs/*
+outputs/*
+metadata/*
+!inputs/.gitkeep
+!outputs/.gitkeep
+!metadata/.gitkeep
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
